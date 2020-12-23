@@ -1,1 +1,1 @@
-Welcome to the ultranotei-core wiki!
+Welcome to the UltraNote Infinity wiki!
