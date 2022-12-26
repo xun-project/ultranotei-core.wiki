@@ -1,1 +1,1 @@
-© 2017-2020 UltraNote XUNI. All rights reserved. | Credits goes to CryptoNote Foundation & Conceal Network
+© 2017-2020 UltraNote XUNI. All rights reserved. | Credits goes to CryptoNote Foundation & UltraNote Infinity Network
